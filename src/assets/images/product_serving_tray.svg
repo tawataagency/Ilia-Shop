@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F6F2EC"/>
+  <ellipse cx="200" cy="242" rx="146" ry="18" fill="#E4DBD0"/>
+  <!-- Brass Handles -->
+  <path d="M58 148C46 148 40 156 40 164C40 172 46 180 58 180" stroke="#C59A45" stroke-width="7" stroke-linecap="round"/>
+  <path d="M342 148C354 148 360 156 360 164C360 172 354 180 342 180" stroke="#C59A45" stroke-width="7" stroke-linecap="round"/>
+  <!-- Tray Rim & Marble Base -->
+  <rect x="56" y="102" width="288" height="122" rx="18" fill="#C59A45"/>
+  <rect x="64" y="108" width="272" height="106" rx="14" fill="#FAF8F5"/>
+  <!-- Subtle Marble Veins -->
+  <path d="M84 128C130 144 166 122 214 148C252 168 292 152 322 178" stroke="#DDD6CE" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M98 188C144 176 186 196 238 176C274 162 296 188 318 194" stroke="#E5DED6" stroke-width="2" stroke-linecap="round"/>
+  <!-- Decorative Cup & Saucer on Tray -->
+  <ellipse cx="145" cy="166" rx="28" ry="13" fill="#ECE6DE" stroke="#D1C7BC" stroke-width="1.5"/>
+  <path d="M126 140H164L159 162C158 167 152 170 145 170C138 170 132 167 131 162L126 140Z" fill="#6B1028"/>
+  <path d="M163 145C170 145 173 151 170 156C168 160 162 160 160 160" stroke="#6B1028" stroke-width="3" stroke-linecap="round"/>
+  <!-- Small Gold Sugar Bowl -->
+  <ellipse cx="242" cy="162" rx="24" ry="16" fill="#FFFFFF" stroke="#C59A45" stroke-width="2"/>
+  <path d="M220 154C224 142 260 142 264 154H220Z" fill="#6B1028"/>
+  <circle cx="242" cy="141" r="4" fill="#C59A45"/>
+</svg>

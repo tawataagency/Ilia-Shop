@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F6F2EC"/>
+  <ellipse cx="200" cy="252" rx="138" ry="16" fill="#E6DDD3"/>
+  <!-- Gift presentation box -->
+  <rect x="64" y="62" width="272" height="176" rx="16" fill="#FFFFFF" stroke="#DFD5CA" stroke-width="2"/>
+  <rect x="76" y="74" width="248" height="152" rx="10" fill="#3B1822"/>
+  <!-- Fork -->
+  <g transform="translate(115 92)">
+    <rect x="11" y="54" width="6" height="62" rx="3" fill="#CBD5E1"/>
+    <path d="M5 10V36C5 44 10 49 14 54C18 49 23 44 23 36V10H19.5V31H16V10H12V31H8.5V10H5Z" fill="#E2E8F0"/>
+    <rect x="10" y="102" width="8" height="16" rx="4" fill="#94A3B8"/>
+  </g>
+  <!-- Knife -->
+  <g transform="translate(166 92)">
+    <path d="M12 8C19 10 22 24 21 56H11V14C11 10 11.5 8 12 8Z" fill="#E2E8F0"/>
+    <rect x="12" y="56" width="7" height="60" rx="3.5" fill="#CBD5E1"/>
+    <rect x="11.5" y="102" width="8" height="16" rx="4" fill="#94A3B8"/>
+  </g>
+  <!-- Tablespoon -->
+  <g transform="translate(216 92)">
+    <ellipse cx="14" cy="27" rx="11" ry="18" fill="#E2E8F0"/>
+    <ellipse cx="14" cy="26" rx="7" ry="12" fill="#CBD5E1"/>
+    <rect x="11" y="44" width="6" height="72" rx="3" fill="#CBD5E1"/>
+    <rect x="10" y="102" width="8" height="16" rx="4" fill="#94A3B8"/>
+  </g>
+  <!-- Teaspoon -->
+  <g transform="translate(264 106)">
+    <ellipse cx="12" cy="21" rx="8.5" ry="14" fill="#E2E8F0"/>
+    <ellipse cx="12" cy="20" rx="5.5" ry="9" fill="#CBD5E1"/>
+    <rect x="9.5" y="34" width="5" height="68" rx="2.5" fill="#CBD5E1"/>
+    <rect x="8.5" y="90" width="7" height="13" rx="3.5" fill="#94A3B8"/>
+  </g>
+  <!-- Gold ribbon accent -->
+  <rect x="76" y="198" width="248" height="4" fill="#C8A252" opacity="0.65"/>
+</svg>

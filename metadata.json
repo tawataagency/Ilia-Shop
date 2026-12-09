@@ -1,0 +1,8 @@
+{
+  "name": "ایلیا شاپ",
+  "description": "پیش‌نمایش فروشگاه اینترنتی ایلیا شاپ— عرضه و فروش انواع ظروف آشپزخانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

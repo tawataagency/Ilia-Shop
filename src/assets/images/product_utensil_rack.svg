@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F6F2EC"/>
+  <ellipse cx="200" cy="252" rx="126" ry="14" fill="#E5DDD3"/>
+  <!-- Stand Base & Rail (echoing Ilia Shop emblem motif) -->
+  <rect x="130" y="230" width="140" height="14" rx="7" fill="#3B232B"/>
+  <rect x="196" y="66" width="8" height="168" rx="4" fill="#4E313A"/>
+  <rect x="108" y="62" width="184" height="10" rx="5" fill="#3B232B"/>
+  <!-- Utensil 1: Ladle -->
+  <g transform="translate(120 68)">
+    <rect x="12" y="4" width="6" height="60" rx="3" fill="#C6945A"/>
+    <rect x="13" y="64" width="4" height="58" rx="2" fill="#4E313A"/>
+    <path d="M2 122C2 138 28 138 28 122H2Z" fill="#6B1028"/>
+  </g>
+  <!-- Utensil 2: Skimmer Spoon -->
+  <g transform="translate(166 68)">
+    <rect x="12" y="4" width="6" height="60" rx="3" fill="#C6945A"/>
+    <rect x="13" y="64" width="4" height="52" rx="2" fill="#4E313A"/>
+    <ellipse cx="15" cy="130" rx="13" ry="18" fill="#D15A38"/>
+    <circle cx="15" cy="126" r="2" fill="#FAF8F5"/>
+    <circle cx="15" cy="134" r="2" fill="#FAF8F5"/>
+  </g>
+  <!-- Utensil 3: Slotted Turner -->
+  <g transform="translate(210 68)">
+    <rect x="12" y="4" width="6" height="60" rx="3" fill="#C6945A"/>
+    <rect x="13" y="64" width="4" height="44" rx="2" fill="#4E313A"/>
+    <rect x="3" y="108" width="24" height="36" rx="5" fill="#467C79"/>
+    <rect x="8" y="116" width="3" height="20" rx="1.5" fill="#FAF8F5"/>
+    <rect x="13.5" y="116" width="3" height="20" rx="1.5" fill="#FAF8F5"/>
+    <rect x="19" y="116" width="3" height="20" rx="1.5" fill="#FAF8F5"/>
+  </g>
+  <!-- Utensil 4: Silicone Spatula -->
+  <g transform="translate(254 68)">
+    <rect x="12" y="4" width="6" height="60" rx="3" fill="#C6945A"/>
+    <rect x="13" y="64" width="4" height="50" rx="2" fill="#4E313A"/>
+    <path d="M5 114H25L23 144C23 147 20 148 15 148C10 148 7 147 7 144L5 114Z" fill="#6B1028"/>
+  </g>
+</svg>
